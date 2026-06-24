@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Command-line tools for Arc network development",
   "homepage": "https://github.com/veliuysal/arc-dev",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/veliuysal/arc-dev/releases/download/v0.1.0/arc-dev-0.1.0-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/veliuysal/arc-dev/releases/download/v0.1.1/arc-dev-0.1.1-x86_64-pc-windows-msvc.zip",
       "hash": "UPDATE_AFTER_RELEASE"
     }
   },
