@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/veliuysal/arc-dev/releases/download/v0.1.1/arc-dev-0.1.1-x86_64-pc-windows-msvc.zip",
-      "hash": "UPDATE_AFTER_RELEASE"
+      "hash": "f38273550d603bd7f419ca18da81ace054dae4f8cb53f2cd49faf29aee9a5e2f"
     }
   },
   "bin": "arc-dev.exe",
